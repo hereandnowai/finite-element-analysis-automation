@@ -1,0 +1,6 @@
+{
+  "name": "Finite Element Analysis Automation",
+  "description": "An AI-powered Finite Element Analysis (FEA) Automation Web App that streamlines the entire simulation process from CAD upload to post-processing and optimization. This tool is designed to reduce time, effort, and manual errors in FEA for mechanical engineers and designers.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
